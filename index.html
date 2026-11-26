@@ -1,11 +1,172 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="ca">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Examen HTML</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 </head>
 <body>
-    
+    <header>
+        <div>
+            <img src="iconos/logo.svg" width="150px" alt="Logo Nova">
+        </div>
+        <div class="botones-header">
+            <button class="white-button">Activitats</button>
+            <button class="white-button">Programa</button>
+            <button class="boton-header-solo">
+                Inscriu-t'hi
+                <img src="iconos/arrow-up.svg" width="20px" alt="Flecha Arriba">
+            </button>
+        </div>
+    </header>
+    <main>
+        <section class="section1">
+            <div>
+                <p class="punto-texto"><span class="punto-verde">·</span> BADALONA  ·  EDICIÓ 2027</p>
+                <h1>El futur es <br> crea <span class="texto-avui">avui.</span></h1>
+                <p class="explicacion-nova">Una jornada per descobrir la tecnologia, compartir idees i transformar la creativitat en projectes reals.</p>
+                <button class="reserva-placa">
+                    Reserva la teva plaça
+                    <img src="iconos/arrow.svg" width="27px" alt="Flecha del boton">
+                </button>
+                    <div class="iconos">
+                        <div class="iconos-div">
+                            <img class="iconos" width="27px" src="iconos/calendar.svg" width="40px" alt="Logo Calendario">
+                            <p>15 maig 2027</p>
+                        </div>
+                        <div class="iconos-div">
+                            <img src="iconos/pin.svg" width="27px" alt="Logo mapa">
+                            <p>Badalona</p>
+                        </div>
+                    </div>
+                <div class="imagen">
+                    <img src="imagenes/hero.jpg" width="600px" alt="Imagen Escenario">
+                </div>
+                <div class="banner-verde">
+                    <div>3 TALLERS</div>
+                    <div><img src="iconos/star.svg" alt="Logo asterisco"></div>
+                    <div>1 JORNADA</div>
+                    <div><img src="iconos/star.svg" alt="Logo asterisco"></div>
+                    <div>ENTRADA GRATUÏTA</div>
+                </div>
+            </div>
+        </section>
+        <section class="section2">
+            <p class="titulos">01 / EXPLORA</h3>
+            <h2>Aprèn fent.</h2>
+            <p class="p-section2">Tres espais per experimentar amb la tecnologia i descobrir noves idees.</p>
+            <div>
+                <div>
+                    <img class="imagen-taller-1" src="imagenes/web.jpg" width="450px" alt="Desarollano Web en visual studio code">
+                    <div>
+                        <p class="p-taller">TALLER / 01</p>
+                        <img src="iconos/arrow-up.svg" width="20px" alt="Logo arriba">
+                    </div>
+                    <div>
+                        <h3>Desenvolupament web</h3>
+                        <p>Construeix experiències digitals amb HTML i CSS.</p>
+                    </div>
+                </div>
+                <div>
+                    <img src="imagenes/design.jpg" alt="Diseño para movil">
+                    <div>
+                        <p class="p-taller">TALLER / 02</p>
+                        <img src="iconos/arrow-up.svg" width="20px" alt="Logo arriba">
+                    </div>
+                    <div>
+                        <h3>Disseny digital</h3>
+                        <p>Experimenta amb formes, colors i interfícies.</p>
+                    </div>
+                </div>
+                <div>
+                    <img src="imagenes/robot.jpg" alt="Robot construiendose">
+                    <div>
+                        <p class="p-taller">TALLER / 03</p>
+                        <img src="iconos/arrow-up.svg" width="20px" alt="Logo flecha arriba">
+                    </div>
+                    <div>
+                        <h3>Robòtica creativa</h3>
+                        <p>Descobreix com connectar el món físic i digital.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div>
+                <p class="titulos">02 / ORGANITZA'T</p>
+                <h2>Programa de la jornada</h2>
+                <p>Una jornada plena de descobriments, creativitat i tecnologia.</p>
+            </div>
+            <div>
+                <table>
+                    <tbody>
+                        <tr>
+                            <td>HORA</td>
+                            <td>ACTIVITAT</td>
+                            <td>ESPAI</td>
+                        </tr>
+                        <tr>
+                            <td>09:00</td>
+                            <td>Benvinguda</td>
+                            <td>Auditori</td>
+                        </tr>
+                        <tr>
+                            <td>10:00</td>
+                            <td>Tallers pràctics</td>
+                            <td>Laboratori</td>
+                        </tr>
+                        <tr>
+                            <td>12:00</td>
+                            <td>Mostra de projectes</td>
+                            <td>Sala NOVA</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        <section>
+            <div>
+                <div>
+                    <p>03 / PARTICIPA</p>
+                    <h2>Ens veiem a NOVA?</h2>
+                    <p>Inscripció gratuïta. Places limitades. Vine a imaginar el futur amb nosaltres.</p>
+                    <div>
+                        <p>15 MAIG 2027 · BADALONA</p>
+                    </div>
+                </div>
+                <div>
+                    <form action="">
+                        <label for="nom-complet">Nom complet</label>
+                        <input type="text" id="nom-complet" name="nom-complet" placeholder="El teu nom">
+                        <label for="correuElectrònic">Correu electrònic</label>
+                        <input type="text" id="correuElectrònic" name="correuElectrònic" placeholder="nom@exemple.cat">
+                        <label for="tallerPreferit">Taller Preferit</label>
+                        <select name="tallerPreferit" id="tallerPreferit">
+                            <option value="daw">Desenvolupament Web</option>
+                            <option value="dissenyDigital">Disseny Digital</option>
+                            <option value="roboticaCreativa">Robòtica Creativa</option>
+                        </select>
+                        <input type="checkbox" id="condicions" name="condicions" value="si">
+                        <label for="condicions">Accepto les condicions de participació</label>
+                        <button>
+                            Inscriu-m'hi
+                            <img src="iconos/arrow.svg" width="20px" alt="Flecha">
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div>
+            <img src="iconos/logo.svg" alt="Logo Nova">
+        </div>
+        <p>Festival de tecnologia i creativitat digital</p>
+        <p>&copy; 2027 NOVA · Badalona</p>
+    </footer>
 </body>
 </html>
