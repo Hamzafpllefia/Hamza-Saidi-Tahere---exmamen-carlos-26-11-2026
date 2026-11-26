@@ -148,3 +148,30 @@ h2{
     color: gray;
 }
 
+.h3-taller{
+    font-size: 35px;
+    font-weight: 600;
+}
+
+.p-texto-taller{
+    font-size: 22px;
+    color: gray;
+}
+
+.section3{
+    background-color: white;
+}
+
+.p-section3{
+    color: grey;
+    font-size: 25px;
+}
+
+table{
+    border-collapse: collapse;
+}
+
+th,td{
+    border: 1px solid black;
+    padding: 8px;
+}
